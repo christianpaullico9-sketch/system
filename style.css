@@ -1,0 +1,175 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #87CEEB;
+}
+
+header h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* ===== AUTH SECTION ===== */
+.auth-section {
+    max-width: 350px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 25px;          
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.input-group {
+    position: relative;
+    margin: 10px auto;
+    width: 95%;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 40px 12px 12px; 
+    border-radius: 10px;
+    border: 2px solid #00aaff;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #2673cc;
+    box-shadow: 0 0 12px #00aaff55;
+    outline: none;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #0077cc;
+    font-size: 1em;
+}
+
+/* ===== AUTH SWITCH TEXT ===== */
+.switch-text {
+    margin-top: 12px;
+    font-size: 0.95em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px; /* distance between text and button */
+}
+
+.switch-text .link-btn {
+    background: none;
+    border: none;
+    color: #0077cc;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.switch-text .link-btn:hover {
+    background-color: #e0f7ff;
+}
+
+.switch-text .link-btn:active {
+    background-color: #cceeff;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3399ff; 
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #2673cc;
+}
+
+button:active {
+    background-color: #1f5fa8;
+}
+
+/* ===== HIDDEN ===== */
+.hidden {
+    display: none;
+}
+
+/* ===== MAIN BUTTONS ===== */
+.top-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.top-buttons button {
+    margin: 6px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+/* ===== TAB CONTENT ===== */
+.tab-content {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.tab-content input {
+    width: 95%;
+    padding: 14px 12px; 
+    border-radius: 10px;
+    border: 2px solid #00aaff;
+    margin: 10px auto;
+    display: block;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.tab-content input:focus {
+    border-color: #2673cc;
+    box-shadow: 0 0 12px #00aaff55;
+    outline: none;
+}
+
+.tab-content button {
+    width: 50%;
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin: 15px auto;
+    display: block;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 2px solid #00aaff;
+    padding: 12px;
+    text-align: center;
+    font-size: 1em;
+}
+
+th {
+    background-color: #cceeff;
+}

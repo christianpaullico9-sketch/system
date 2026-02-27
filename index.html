@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Information Management System</h1>
+</header>
+
+<!-- ===== LOGIN ===== -->
+<section id="loginSection" class="auth-section">
+    <h2>Login</h2>
+
+    <div class="input-group">
+        <input id="loginUsername" placeholder="Username">
+    </div>
+
+    <div class="input-group">
+        <input id="loginPassword" type="password" placeholder="Password">
+        <i class="fa-solid fa-eye toggle-password"
+           onclick="togglePassword('loginPassword', this)"></i>
+    </div>
+
+    <button type="button" id="loginBtn">Login</button>
+
+    <p>
+        Don't have an account?
+        <button type="button" id="showRegister" class="link-btn">Register</button>
+    </p>
+</section>
+
+<!-- ===== REGISTER ===== -->
+<section id="registerSection" class="auth-section hidden">
+    <h2>Register</h2>
+
+    <div class="input-group">
+        <input id="regUsername" placeholder="Username">
+    </div>
+
+    <div class="input-group">
+        <input id="regPassword" type="password" placeholder="Password">
+        <i class="fa-solid fa-eye toggle-password"
+           onclick="togglePassword('regPassword', this)"></i>
+    </div>
+
+    <div class="input-group">
+        <input id="regConfirmPassword" type="password" placeholder="Confirm Password">
+        <i class="fa-solid fa-eye toggle-password"
+           onclick="togglePassword('regConfirmPassword', this)"></i>
+    </div>
+
+    <button type="button" id="registerBtn">Register</button>
+
+    <p>
+       I already have an account?
+        <button type="button" id="showLogin" class="link-btn">Login</button>
+    </p>
+</section>
+
+<!-- ===== MAIN MENU BUTTONS ===== -->
+<div class="top-buttons hidden" id="mainButtons">
+    <button data-target="addSection">Add Student</button>
+    <button data-target="viewSection">View Students</button>
+    <button data-target="searchSection">Search Student</button>
+    <button data-target="updateSection">Update Student</button>
+    <button data-target="deleteSection">Delete Student</button>
+    <button type="button" id="btnExit">Exit</button>
+</div>
+
+<main>
+    <!-- Add Student -->
+    <section id="addSection" class="tab-content hidden">
+        <h2>Add Student</h2>
+        <input id="id" placeholder="Student ID">
+        <input id="name" placeholder="Full Name">
+        <input id="course" placeholder="Course">
+        <input id="year" placeholder="Year Level">
+        <input id="age" type="number" placeholder="Age">
+        <button type="button" id="saveStudent">Save Student</button>
+    </section>
+
+    <!-- View Students -->
+    <section id="viewSection" class="tab-content hidden">
+        <h2>All Students</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Year</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </section>
+
+    <!-- Search Student -->
+    <section id="searchSection" class="tab-content hidden">
+        <h2>Search Student</h2>
+        <input id="searchInput" placeholder="Enter ID or Name">
+        <button type="button" id="searchStudentBtn">Search</button>
+        <table>
+            <tbody id="searchBody"></tbody>
+        </table>
+    </section>
+
+    <!-- Update Student -->
+    <section id="updateSection" class="tab-content hidden">
+        <h2>Update Student</h2>
+        <input id="updateId" placeholder="Enter Student ID">
+        <input id="updateCourse" placeholder="New Course">
+        <input id="updateYear" placeholder="New Year Level">
+        <input id="updateAge" type="number" placeholder="New Age">
+        <button type="button" id="updateStudentBtn">Update Student</button>
+    </section>
+
+    <!-- Delete Student -->
+    <section id="deleteSection" class="tab-content hidden">
+        <h2>Delete Student</h2>
+        <input id="deleteId" placeholder="Enter Student ID">
+        <button type="button" id="deleteStudentBtn">Delete Student</button>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
